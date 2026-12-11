@@ -1,0 +1,478 @@
+/* 1. Dasar */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #0f172a;
+    background-color: #f8fafc;
+}
+
+a {
+    color: #4f46e5;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* 2. Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 32px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.navbar .brand {
+    font-size: 18px;
+    font-weight: 700;
+    color: #4f46e5;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 14px;
+}
+
+.menu a {
+    color: #64748b;
+}
+
+.menu .akun {
+    padding-left: 18px;
+    border-left: 1px solid #e2e8f0;
+    color: #64748b;
+}
+
+.menu .akun a {
+    font-weight: 700;
+    color: #4f46e5;
+}
+
+/* 3. Tata letak */
+.tata-letak {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 24px;
+}
+
+.konten {
+    flex: 1;
+    min-width: 0;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.konten h1 {
+    margin: 0 0 4px;
+    font-size: 24px;
+}
+
+.ringkas {
+    margin: 0 0 14px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* 4. Sidebar */
+.sidebar {
+    width: 240px;
+    padding: 18px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.sidebar h2 {
+    margin: 0 0 10px;
+    font-size: 14px;
+}
+
+.sidebar ul {
+    margin: 0 0 20px;
+    padding: 0;
+    list-style: none;
+}
+
+.daftar-kategori a {
+    display: block;
+    padding: 7px 10px;
+    border-radius: 6px;
+    color: #0f172a;
+    font-size: 14px;
+}
+
+.daftar-kategori a:hover {
+    background-color: #f1f5f9;
+    text-decoration: none;
+}
+
+.daftar-kategori a.aktif {
+    background-color: #eef2ff;
+    color: #4f46e5;
+    font-weight: 600;
+}
+
+.ringkasan li {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 13px;
+}
+
+.ringkasan span {
+    color: #64748b;
+}
+
+/* 5. Tabel */
+.tabel-data {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.tabel-data caption {
+    padding-bottom: 6px;
+    text-align: left;
+    font-style: italic;
+    color: #64748b;
+}
+
+.tabel-data th,
+.tabel-data td {
+    padding: 9px 10px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: top;
+}
+
+.tabel-data thead th {
+    background-color: #f1f5f9;
+    font-size: 12px;
+}
+
+.judul-buku {
+    font-weight: 600;
+}
+
+/* 6. Tombol */
+button {
+    padding: 9px 16px;
+    border: 0;
+    border-radius: 6px;
+    background-color: #4f46e5;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4338ca;
+}
+
+/* 7. Pesan */
+.pesan-error {
+    margin: 0 0 14px;
+    padding: 10px 14px;
+    background-color: #fdecef;
+    border: 1px solid #f5c2c7;
+    border-radius: 8px;
+    color: #dc2626;
+}
+
+.pesan-sukses {
+    margin: 0 0 14px;
+    padding: 10px 14px;
+    background-color: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 8px;
+    color: #047857;
+}
+
+/* 8. Footer */
+.footer {
+    padding: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.footer p {
+    margin: 2px 0;
+}
+
+/* 14. Halaman masuk */
+.latar-masuk {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #f8fafc;
+}
+
+.kartu-masuk {
+    width: 380px;
+    padding: 28px 32px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.kartu-masuk h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+}
+
+.kartu-masuk .ringkas {
+    margin: 0 0 20px;
+}
+
+.kartu-masuk .pesan-error {
+    margin: 14px 0;
+}
+
+/* 15. Form vertikal dan pesan error */
+.form-vertikal {
+    max-width: 460px;
+}
+
+.form-vertikal p {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 0 0 14px;
+}
+
+.form-vertikal label {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.form-vertikal input,
+.form-vertikal select {
+    padding: 9px 11px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.form-vertikal button {
+    align-self: flex-start;
+}
+
+ul.pesan-error {
+    margin: 0 0 18px;
+    padding: 12px 12px 12px 30px;
+    background-color: #fdecef;
+    border: 1px solid #f5c2c7;
+    border-radius: 8px;
+    color: #dc2626;
+}
+
+.form-cari label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.form-cari input {
+    width: 100%;
+    margin-bottom: 8px;
+    padding: 8px 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.form-cari button {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Layar kecil */
+@media (max-width: 760px) {
+    .tata-letak {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .navbar {
+        padding: 12px 16px;
+    }
+}
+
+/* 16. Tugas modifikasi: urutan katalog dan halaman kategori */
+.form-urut {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 14px;
+    font-size: 14px;
+}
+
+.form-urut label {
+    color: #64748b;
+}
+
+.form-urut select {
+    padding: 7px 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.tabel-data tfoot th,
+.tabel-data tfoot td {
+    background-color: #f1f5f9;
+    font-weight: 700;
+}
+
+    .aksi {
+    white-space: nowrap;
+}
+
+.aksi a {
+    margin-right: 0.75rem;
+}
+
+.form-hapus {
+    display: inline;
+}
+
+.form-hapus .tautan-bahaya {
+    display: inline;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #f20d0d;
+    font: inherit;
+    cursor: pointer;
+}
+
+.form-hapus .tautan-bahaya:hover {
+    text-decoration: underline;
+}
+
+.tabel-data td.aksi {
+    white-space: nowrap;
+}
+
+.tabel-data td.aksi a {
+    color: #4f46e5;
+    font-weight: 600;
+    text-decoration: none;
+    margin-right: 0.6rem;
+}
+
+.tabel-data td.aksi a:hover {
+    text-decoration: underline;
+}
+
+/* Form hapus dibuat inline agar tidak turun ke baris baru */
+.form-hapus {
+    display: inline;
+    margin: 0;
+}
+
+/* Tombol yang tampil seperti tautan berwarna merah */
+.tautan-bahaya {
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    font-weight: 600;
+    color: #dc2626;
+    cursor: pointer;
+}
+
+.tautan-bahaya:hover,
+.tautan-bahaya:focus-visible {
+    text-decoration: underline;
+}
+.tabel-data td.aksi a.tautan-hapus {
+    color: #dc2626;
+}
+
+.tombol-bahaya {
+    background: #dc2626;
+    color: #fff;
+    margin-right: 0.75rem;
+}
+.pilih-tema {
+    display: flex;
+    gap: 0.5rem;
+    margin: 0.5rem 0 1rem;
+}
+
+.pilih-tema button {
+    padding: 0.3rem 0.8rem;
+    font-size: 0.85rem;
+}
+
+/* Tema gelap: hanya aktif bila <body class="tema-gelap"> */
+body.tema-gelap {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+.tema-gelap .navbar,
+.tema-gelap main,
+.tema-gelap aside {
+    background: #1e293b;
+    color: #e2e8f0;
+    border-color: #334155;
+}
+
+.tema-gelap h1,
+.tema-gelap h2,
+.tema-gelap .judul-buku {
+    color: #f8fafc;
+}
+
+.tema-gelap .ringkas,
+.tema-gelap caption {
+    color: #94a3b8;
+}
+
+.tema-gelap .tabel-data th {
+    background: #334155;
+    color: #f1f5f9;
+}
+
+.tema-gelap .tabel-data td {
+    border-color: #334155;
+}
+
+.tema-gelap input,
+.tema-gelap select {
+    background: #0f172a;
+    color: #e2e8f0;
+    border-color: #475569;
+}
+
+.tema-gelap a {
+    color: #a5b4fc;
+}
+
